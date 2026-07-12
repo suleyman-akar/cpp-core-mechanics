@@ -1,2 +1,2 @@
 # cpp-core-mechanics
-My C++ implementations of arrays, structs, and flow control mechanisms
+Optimized C++ solutions for algorithmic challenges, focusing on core language mechanics and efficient data structures.
